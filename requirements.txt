@@ -1,0 +1,6 @@
+instaloader
+pyperclip
+pynput
+pyautogui
+pillow
+
